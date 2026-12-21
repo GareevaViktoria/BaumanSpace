@@ -1,0 +1,19 @@
+test_authorization (test_booking.TestBooking.test_authorization) ... ok
+test_cancellation (test_booking.TestBooking.test_cancellation) ... ok
+test_capacity_recheck (test_booking.TestBooking.test_capacity_recheck) ... ok
+test_equipment (test_booking.TestBooking.test_equipment) ... ok
+test_import (test_booking.TestBooking.test_import) ... ok
+test_interval_and_input (test_booking.TestBooking.test_interval_and_input) ... ok
+test_paths (test_booking.TestBooking.test_paths) ... ok
+test_pending_collision (test_booking.TestBooking.test_pending_collision) ... ok
+test_restore (test_booking.TestBooking.test_restore) ... ok
+test_revision_and_draft (test_booking.TestBooking.test_revision_and_draft) ... ok
+test_series_rollback (test_booking.TestBooking.test_series_rollback) ... ok
+test_teacher (test_booking.TestBooking.test_teacher) ... ok
+test_time_bounds (test_booking.TestBooking.test_time_bounds) ... ok
+test_weeks (test_booking.TestBooking.test_weeks) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.158s
+
+OK
